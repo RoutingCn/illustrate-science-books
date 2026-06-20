@@ -1,0 +1,4 @@
+interface:
+  display_name: "科普图书插图"
+  short_description: "为科普图书规划试稿批量生成并统一管理科学准确的系列插图"
+  default_prompt: "Use $illustrate-science-books to plan and create illustrations for my science book."
